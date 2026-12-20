@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "vurgclient",
+  "version": "${version}",
+  "name": "VurgClient",
+  "description": "Right Shift opens a menu with Kill Aura and ESP toggles.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.vurgclient.VurgClient"]
+  },
+  "mixins": ["vurgclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
